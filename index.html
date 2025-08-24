@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CustomCraft - Personalized Products</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <div class="logo-text">CustomCraft</div>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#customize">Customize</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#vacancy">Vacancy</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <button class="btn btn-outline user-btn">Login</button>
+                <button class="btn btn-primary user-btn">Signup</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Create Your Unique Style</h1>
+            <p>Design personalized products that express your personality. From custom apparel to photo frames, we bring your ideas to life with premium quality and craftsmanship.</p>
+            
+            <div class="hero-btns">
+                <a href="#customize" class="btn btn-primary">Start Customizing</a>
+                <a href="#products" class="btn btn-outline">Explore Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <div class="services-p">
+                <p>We offer a range of customization services to meet all your personalized product needs</p>  
+                </div>
+            </div>
+            
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Custom Apparel</h3>
+                    <p>Design your own t-shirts, hoodies, and more with custom prints and embroidery.</p>
+                    <button class="btn btn-outline" onclick="openCustomizer('tshirt')">Learn More</button>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Photo Products</h3>
+                    <p>Create personalized photo frames, canvas prints, and custom photo books.</p>
+                    <button class="btn btn-outline" onclick="openCustomizer('frame')">Learn More</button>
+                </div> 
+                
+                 <!-- <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Event Gifting</h3>
+                    <p>Customized gifts for weddings, birthdays, corporate events, and special occasions.</p>
+                    <a href="#products" class="btn btn-outline">Learn More</a>
+                </div> 
+                
+                 <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Bulk Orders</h3>
+                    <p>Custom products for teams, events, and promotional materials at wholesale prices.</p>
+                    <a href="#" class="btn btn-outline">Learn More</a>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p>Discover our most popular customizable products that customers love</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">Best Seller</span>
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Custom T-Shirt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Cotton T-Shirt</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(128 reviews)</span>
+                        </div>
+                        <p>100% cotton, available in multiple colors with custom printing options.</p>
+                        <div class="product-price">$24.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline" onclick="openCustomizer('tshirt')">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Photo Frame">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wooden Photo Frame</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(64 reviews)</span>
+                        </div>
+                        <p>Handcrafted wooden frame with customizable engraving options.</p>
+                        <div class="product-price">$29.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline" onclick="openCustomizer('frame')">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Coffee Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Coffee Mug</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(92 reviews)</span>
+                        </div>
+                        <p>Dishwasher-safe ceramic mug with full-color custom printing.</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Coffee Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Coffee Mug</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(92 reviews)</span>
+                        </div>
+                        <p>Dishwasher-safe ceramic mug with full-color custom printing.</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Coffee Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Coffee Mug</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(92 reviews)</span>
+                        </div>
+                        <p>Dishwasher-safe ceramic mug with full-color custom printing.</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Coffee Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Coffee Mug</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(92 reviews)</span>
+                        </div>
+                        <p>Dishwasher-safe ceramic mug with full-color custom printing.</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Customization Section -->
+    <section class="customize" id="customize"> 
+        <div class="container">
+            <div class="section-title">
+                <h2>Customize Your Products</h2>
+                <p>Create something truly unique with our easy-to-use customization tools</p>
+            </div>
+            
+            <div class="customize-options">
+                <div class="customize-card">
+                    <div class="customize-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <h3>Custom T-Shirt</h3>
+                    <p>Design your own t-shirt with custom text, colors, and images</p>
+                    <button class="btn btn-outline" onclick="openCustomizer('tshirt')">Start Designing</button>
+                </div>
+                
+                <div class="customize-card">
+                    <div class="customize-icon">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h3>Custom Photo Frame</h3>
+                    <p>Create a unique photo frame with your special memories</p>
+                    <button class="btn btn-outline" onclick="openCustomizer('frame')">Start Designing</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- product slider -->
+    <!-- <div class=" slider-container">
+        <div class="header">
+            <h1>Premium Collection</h1>
+            <p>Discover our exclusive products with automated showcase</p>
+        </div> -->
+        
+        <div class="slider-container">
+            <div class="slider" id="slider">
+                <!-- Slide 1 -->
+                <div class="slide active">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="Wireless Headphones">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Electronics</div>
+                        <h2 class="product-title">Premium Wireless Headphones</h2>
+                        <p class="product-description">Experience crystal-clear sound with our noise-cancelling headphones. Featuring 30-hour battery life, Bluetooth 5.2, and ultra-comfortable design for all-day wear.</p>
+                        <div class="product-price">
+                            <div class="current-price">$189.99</div>
+                            <div class="old-price">$249.99</div>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="timer-bar"></div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="slide">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2F0Y2h8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Smart Watch">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Wearables</div>
+                        <h2 class="product-title">Luxury Smart Watch</h2>
+                        <p class="product-description">Track your fitness, receive notifications, and make payments with our premium smartwatch. Features heart rate monitoring, GPS, and 7-day battery life.</p>
+                        <div class="product-price">
+                            <div class="current-price">$349.99</div>
+                            <div class="old-price">$399.99</div>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="timer-bar"></div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="slide">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c21hcnQlMjBzcGVha2VyfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60" alt="Smart Speaker">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Audio</div>
+                        <h2 class="product-title">Smart Home Speaker</h2>
+                        <p class="product-description">Fill your home with rich, room-filling sound. Voice-controlled with premium audio quality and seamless smart home integration.</p>
+                        <div class="product-price">
+                            <div class="current-price">$199.99</div>
+                            <div class="old-price">$229.99</div>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="timer-bar"></div>
+                </div>
+                
+                <!-- Slide 4 -->
+                <div class="slide">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2hvZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=500&q=60" alt="Running Shoes">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">Footwear</div>
+                        <h2 class="product-title">Ultra-Comfort Running Shoes</h2>
+                        <p class="product-description">Experience unparalleled comfort with our premium running shoes. Featuring advanced cushioning technology and breathable materials.</p>
+                        <div class="product-price">
+                            <div class="current-price">$129.99</div>
+                            <div class="old-price">$159.99</div>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="timer-bar"></div>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <button class="control-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="control-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="slider-indicators" id="indicators">
+            <div class="indicator active" data-index="0"></div>
+            <div class="indicator" data-index="1"></div>
+            <div class="indicator" data-index="2"></div>
+            <div class="indicator" data-index="3"></div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- product-card -->
+     <section class="products" id="product-card">
+        <div class="container">
+            <div class="section-title">
+                <h2>Suggest For You</h2>
+                <p>Our bestselling customizable itmes, made to match your vibe</p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">Best Seller</span>
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="Custom T-Shirt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Cotton T-Shirt</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(128 reviews)</span>
+                        </div>
+                        <p>100% cotton, available in multiple colors with custom printing options.</p>
+                        <div class="product-price">$24.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline" onclick="openCustomizer('tshirt')">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="product-badge">New</span>
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Photo Frame">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wooden Photo Frame</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(64 reviews)</span>
+                        </div>
+                        <p>Handcrafted wooden frame with customizable engraving options.</p>
+                        <div class="product-price">$29.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline" onclick="openCustomizer('frame')">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Coffee Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Coffee Mug</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(92 reviews)</span>
+                        </div>
+                        <p>Dishwasher-safe ceramic mug with full-color custom printing.</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+<div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Coffee Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Coffee Mug</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(92 reviews)</span>
+                        </div>
+                        <p>Dishwasher-safe ceramic mug with full-color custom printing.</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Coffee Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Coffee Mug</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(92 reviews)</span>
+                        </div>
+                        <p>Dishwasher-safe ceramic mug with full-color custom printing.</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1479&q=80" alt="Coffee Mug">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ceramic Coffee Mug</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(92 reviews)</span>
+                        </div>
+                        <p>Dishwasher-safe ceramic mug with full-color custom printing.</p>
+                        <div class="product-price">$16.99</div>
+                        <div class="product-actions">
+                            <!-- <button class="btn btn-outline">Customize</button> -->
+                            <button class="btn btn-primary">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- vacancy-sectio -->
+      <!-- <section class="vacancy" id="vacancy">
+        <div class="container">
+            <div class="section-title">
+                <h2>Join Our Team</h2>
+                <p>We're always looking for creative and talented individuals to join our growing team</p>
+            </div>
+            
+            <div class="vacancy-cards">
+                <div class="vacancy-card">
+                    <div class="vacancy-header">
+                        <h3>Graphic Designer</h3>
+                        <p>Full-time | Remote</p>
+                    </div>
+                    <div class="vacancy-body">
+                        <div class="vacancy-info">
+                            <div class="vacancy-detail">
+                                <i class="fas fa-map-marker-alt"></i> Anywhere
+                            </div>
+                            <div class="vacancy-detail">
+                                <i class="fas fa-dollar-sign"></i> $45,000 - $65,000
+                            </div>
+                        </div>
+                        <p class="vacancy-desc">
+                            We're looking for a talented graphic designer to create custom designs for our clients. You'll work with our team to bring customer ideas to life.
+                        </p>
+                        <button class="btn btn-primary" style="width: 100%;">Apply Now</button>
+                    </div>
+                </div>
+                
+                <div class="vacancy-card">
+                    <div class="vacancy-header">
+                        <h3>Frontend Developer</h3>
+                        <p>Full-time | New York</p>
+                    </div>
+                    <div class="vacancy-body">
+                        <div class="vacancy-info">
+                            <div class="vacancy-detail">
+                                <i class="fas fa-map-marker-alt"></i> New York
+                            </div>
+                            <div class="vacancy-detail">
+                                <i class="fas fa-dollar-sign"></i> $75,000 - $95,000
+                            </div>
+                        </div>
+                        <p class="vacancy-desc">
+                            Help us build and improve our customization platform. We need a skilled frontend developer with experience in React and modern JavaScript.
+                        </p>
+                        <button class="btn btn-primary" style="width: 100%;">Apply Now</button>
+                    </div>
+                </div>
+                
+                <div class="vacancy-card">
+                    <div class="vacancy-header">
+                        <h3>Customer Support</h3>
+                        <p>Part-time | Remote</p>
+                    </div>
+                    <div class="vacancy-body">
+                        <div class="vacancy-info">
+                            <div class="vacancy-detail">
+                                <i class="fas fa-map-marker-alt"></i> Anywhere
+                            </div>
+                            <div class="vacancy-detail">
+                                <i class="fas fa-dollar-sign"></i> $20 - $25/hr
+                            </div>
+                        </div>
+                        <p class="vacancy-desc">
+                            Provide exceptional support to our customers. Help them with orders, customization questions, and product information. Flexible hours.
+                        </p>
+                        <button class="btn btn-primary" style="width: 100%;">Apply Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>   -->
+
+
+<!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Customer Testimonials</h2>
+                <p>Hear what our satisfied customers have to say about our products and services</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The custom t-shirt I ordered was perfect! The quality exceeded my expectations and the design came out exactly as I imagined. Will definitely order again!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">S</div>
+                        <div class="author-info">
+                            <h4>Raj Pal</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "I ordered custom photo frames for my wedding photos, and they were absolutely stunning! The quality is excellent and they arrived right on time. Highly recommend!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">M</div>
+                        <div class="author-info">
+                            <h4>AMIT GHOSH</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The team at CustomCraft helped me create unique gifts for my entire team. The customization process was easy and the results were fantastic! Great customer service."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-img">J</div>
+                        <div class="author-info">
+                            <h4>Priya Sen</h4>
+                            <p>Corporate Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>CustomCraft</h4>
+                    <p>Creating unique, personalized products since 2015. We specialize in custom apparel, photo products, and personalized gifts.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#customize"><i class="fas fa-chevron-right"></i> Customize</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                        <li><a href="#vacancy"><i class="fas fa-chevron-right"></i> Vacancy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Custom T-Shirts</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Photo Frames</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Personalized Mugs</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Custom Notebooks</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Special Event Gifts</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Design Street, Creative City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@customcraft.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM - 6PM EST</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 CustomCraft. All rights reserved. | Designed with <i class="fas fa-heart" style="color: var(--accent);"></i> for creative minds</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Customizer Modal -->
+    <div class="modal" id="customizer-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeCustomizer()">&times;</span>
+            <div class="customizer-container">
+                <div class="customizer-preview">
+                    <h3>Your Design Preview</h3>
+                    <div class="tshirt-preview">
+                        <img id="tshirt-base" class="tshirt-base" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1480&q=80" alt="T-Shirt Base">
+                        <img id="design-preview" class="tshirt-design" src="" alt="Custom Design">
+                        <div id="text-preview" style="position: absolute; z-index: 3; color: #333; font-family: Arial; font-size: 24px; text-align: center;">Your Text Here</div>
+                    </div>
+                </div>
+                
+                <div class="customizer-controls">
+                    <h2>Customize Your T-Shirt</h2>
+                    
+                    <div class="control-group">
+                        <h3>Select Color</h3>
+                        <div class="color-options">
+                            <div class="color-option selected" style="background-color: #ffffff;" onclick="selectColor('#ffffff', 'white')"></div>
+                            <div class="color-option" style="background-color: #000000;" onclick="selectColor('#000000', 'black')"></div>
+                            <div class="color-option" style="background-color: #ff6b6b;" onclick="selectColor('#ff6b6b', 'red')"></div>
+                            <div class="color-option" style="background-color: #4ecdc4;" onclick="selectColor('#4ecdc4', 'teal')"></div>
+                            <div class="color-option" style="background-color: #6a11cb;" onclick="selectColor('#6a11cb', 'purple')"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="control-group">
+                        <h3>Upload Your Design</h3>
+                        <div class="upload-container" onclick="document.getElementById('design-upload').click()">
+                            <i class="fas fa-cloud-upload-alt" style="font-size: 48px; color: #6a11cb;"></i>
+                            <p>Click to upload your design</p>
+                            <p style="font-size: 14px; color: #6c757d;">(JPG, PNG, SVG - Max 5MB)</p>
+                            <input type="file" id="design-upload" accept="image/*" style="display: none;" onchange="handleDesignUpload(event)">
+                        </div>
+                    </div>
+                    
+                    <div class="control-group">
+                        <h3>Add Custom Text</h3>
+                        <div class="text-controls">
+                            <input type="text" id="custom-text" class="text-input" placeholder="Enter your text here" oninput="updateTextPreview()">
+                            <select id="font-select" class="font-select" onchange="updateTextPreview()">
+                                <option value="Arial, sans-serif">Arial</option>
+                                <option value="'Times New Roman', serif">Times New Roman</option>
+                                <option value="'Courier New', monospace">Courier New</option>
+                                <option value="'Comic Sans MS', cursive">Comic Sans</option>
+                            </select>
+                            <input type="color" id="text-color" class="color-select" value="#333333" onchange="updateTextPreview()">
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary add-to-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
+<script src="index.js"></script>
+</body>
+</html>
